@@ -8,7 +8,7 @@ import { useSheetResearchReports } from '../hooks/useSheetResearchReports.js'
 import { site } from '../site.config.js'
 
 const facts = [
-  { value: 'Five sectors', label: 'Technology to Financials' },
+  { value: 'Four sectors', label: 'Technology to Energy' },
   { value: 'Research reports', label: 'Published across asset classes' },
   { value: 'Updates', label: 'Brief notes on our investments' },
   { value: 'Long-only', label: 'ESG-screened, no leverage' },
@@ -27,7 +27,7 @@ export default function Home() {
             {site.name} · {site.location}
           </Eyebrow>
           <h1 className="max-w-[16ch] font-display text-[clamp(2.6rem,8vw,5.4rem)] leading-[1.03] font-light tracking-[-0.03em]">
-            Original research, <span className="text-blue">on the record.</span>
+            Research-Led <span className="text-blue">Equity Investment.</span>
           </h1>
         </Reveal>
       </Container>
@@ -47,10 +47,11 @@ export default function Home() {
       <DarkBand className="mt-16 sm:mt-20">
         <Reveal>
           <p className="max-w-[24ch] font-display text-[clamp(1.6rem,4vw,2.6rem)] leading-[1.2] font-light tracking-[-0.02em]">
-            A student investment society at the University of Liverpool.
+            A student-managed investment fund at the University of Liverpool.
           </p>
           <p className="mt-6 max-w-xl text-[0.98rem] leading-relaxed text-mute-dark">
-            Five sector teams research listed companies. Published research spans asset classes
+            Managing over £10,000, with four sector teams researching listed companies. Published
+            research spans asset classes
             from fixed income to private markets, with brief updates on our investment activity
             throughout the year.
           </p>

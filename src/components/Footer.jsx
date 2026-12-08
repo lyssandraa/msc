@@ -25,7 +25,7 @@ export default function Footer() {
         </div>
 
         <p className="mt-10 max-w-3xl border-t border-line pt-8 text-[0.8rem] leading-relaxed text-mute">
-          {site.name} is an independent student investment society in {site.location}. It does
+          {site.name} is an independent student-managed investment fund in {site.location}. It does
           not manage money on behalf of external investors or the public, and nothing on this
           site is investment advice or an offer or invitation to invest. Research shown during
           launch is illustrative.

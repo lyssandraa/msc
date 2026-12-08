@@ -8,8 +8,8 @@ export const stages = [
   {
     number: '02',
     stage: 'Internal review',
-    title: 'CIO review',
-    body: 'The Chief Investment Officer reviews pitch quality before submission. Insufficient analysis is returned to the team rather than taken forward.',
+    title: 'Director review',
+    body: 'A Director reviews pitch quality before submission. Insufficient analysis is returned to the team rather than taken forward.',
   },
   {
     number: '03',
@@ -21,6 +21,6 @@ export const stages = [
     number: '04',
     stage: 'Execution',
     title: 'Execution and monitoring',
-    body: 'The Executive Committee places the trade with the stop-loss set at execution. Head Analysts monitor positions, and the Chief Risk Officer reviews every position weekly against mandate limits.',
+    body: 'The Executive Committee places the trade with the stop-loss set at execution. Head Analysts monitor positions, and the Directors review every position weekly against mandate limits.',
   },
 ]

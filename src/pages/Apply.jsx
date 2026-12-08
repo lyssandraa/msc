@@ -5,7 +5,7 @@ import { site } from '../site.config.js'
 
 const points = [
   'No prior finance experience is required.',
-  'Analysts join one of five sector teams and meet weekly through the term.',
+  'Analysts join one of four sector teams and meet weekly through the term.',
   'You will be writing and presenting research from the start, with the committee reviewing every pitch.',
 ]
 
